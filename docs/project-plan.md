@@ -19,6 +19,8 @@ The repository is greenfield apart from:
 
 The approved direction is C#, Avalonia, SQLite, and a clean separation between scanning/domain logic, persistence, LensVisualizer integration, and UI.
 
+Bootstrap should use the installed `.NET 10.0.300` SDK and `net10.0` target framework.
+
 ## Topic Docs
 
 | Topic | Read when |
@@ -54,7 +56,3 @@ No question blocks Phase 1.
 Before LensVisualizer integration work:
 
 - What is the local path to the LensVisualizer checkout?
-
-Before bootstrapping:
-
-- Should the solution target the currently installed `.NET 9.0.200`, or should a newer SDK be installed first?

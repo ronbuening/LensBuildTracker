@@ -4,10 +4,11 @@ This document records the intended setup steps for the initial .NET/Avalonia sol
 
 ## Current Local Environment
 
-Observed during planning:
+Observed on 2026-06-03:
 
 ```text
-.NET SDK: 9.0.200
+.NET SDKs: 9.0.200, 10.0.300
+Selected bootstrap SDK: .NET 10.0.300
 Avalonia templates: not installed
 Repository: greenfield, with README.md and LICENSE only
 ```
@@ -15,10 +16,10 @@ Repository: greenfield, with README.md and LICENSE only
 Recommended target framework for the first bootstrap:
 
 ```text
-net9.0
+net10.0
 ```
 
-If a newer SDK is installed before implementation, update the commands and `Directory.Build.props` accordingly.
+If a future SDK is selected before implementation, update the `--framework` values below accordingly.
 
 ## Prerequisites
 
@@ -53,14 +54,14 @@ Run from the repository root:
 ```bash
 dotnet new sln -n LensBuildTracker
 
-mkdir -p src tests docs
+mkdir -p src tests
 
-dotnet new classlib -n LensTracker.Core -o src/LensTracker.Core --framework net9.0
-dotnet new classlib -n LensTracker.Store -o src/LensTracker.Store --framework net9.0
-dotnet new classlib -n LensTracker.LensVisualizer -o src/LensTracker.LensVisualizer --framework net9.0
-dotnet new console -n LensTracker.Cli -o src/LensTracker.Cli --framework net9.0
-dotnet new avalonia.mvvm -n LensTracker.App -o src/LensTracker.App --framework net9.0
-dotnet new xunit -n LensTracker.Tests -o tests/LensTracker.Tests --framework net9.0
+dotnet new classlib -n LensTracker.Core -o src/LensTracker.Core --framework net10.0
+dotnet new classlib -n LensTracker.Store -o src/LensTracker.Store --framework net10.0
+dotnet new classlib -n LensTracker.LensVisualizer -o src/LensTracker.LensVisualizer --framework net10.0
+dotnet new console -n LensTracker.Cli -o src/LensTracker.Cli --framework net10.0
+dotnet new avalonia.mvvm -n LensTracker.App -o src/LensTracker.App --framework net10.0
+dotnet new xunit -n LensTracker.Tests -o tests/LensTracker.Tests --framework net10.0
 
 dotnet sln add src/LensTracker.Core/LensTracker.Core.csproj
 dotnet sln add src/LensTracker.Store/LensTracker.Store.csproj
