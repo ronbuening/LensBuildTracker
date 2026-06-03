@@ -12,15 +12,17 @@ The first useful version should answer:
 
 ## Current State
 
-The repository is still in planning/bootstrap mode.
+The repository has the initial .NET/Avalonia solution skeleton.
 
-Existing source is intentionally minimal:
+Existing source is intentionally minimal and generated:
 
-- `README.md`
-- `LICENSE`
+- `LensBuildTracker.slnx`
+- Shared build and editor settings
+- Project folders in `src/`
+- Test project in `tests/`
 - Planning docs in `docs/`
 
-Do not assume an application has already been created until the .NET solution exists.
+Do not assume application behavior exists yet; domain models, scanning, persistence, LensVisualizer integration, and UI workflows still need implementation.
 
 ## Progressive Disclosure
 

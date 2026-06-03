@@ -10,16 +10,17 @@ Use this file as an index. For implementation work, read only the topic docs rel
 
 ## Current Status
 
-The repository is greenfield apart from:
+The repository has the initial solution skeleton:
 
-- `README.md`
-- `LICENSE`
-- Planning docs
-- Git metadata
+- `LensBuildTracker.slnx`
+- Shared build and editor settings
+- Project folders under `src/`
+- Test project under `tests/`
+- Planning docs under `docs/`
 
 The approved direction is C#, Avalonia, SQLite, and a clean separation between scanning/domain logic, persistence, LensVisualizer integration, and UI.
 
-Bootstrap should use the installed `.NET 10.0.300` SDK and `net10.0` target framework.
+The solution uses the installed `.NET 10.0.300` SDK and `net10.0` target framework. Domain models and application behavior are not implemented yet.
 
 ## Topic Docs
 

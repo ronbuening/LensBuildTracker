@@ -1,6 +1,6 @@
 # LensBuildTracker Setup And Bootstrap
 
-This document records the intended setup steps for the initial .NET/Avalonia solution. It does not assume the application projects already exist.
+This document records the setup steps for the initial .NET/Avalonia solution. The solution skeleton now exists, but these commands remain the bootstrap reference.
 
 ## Current Local Environment
 
@@ -9,8 +9,8 @@ Observed on 2026-06-03:
 ```text
 .NET SDKs: 9.0.200, 10.0.300
 Selected bootstrap SDK: .NET 10.0.300
-Avalonia templates: not installed
-Repository: greenfield, with README.md and LICENSE only
+Avalonia templates: installed
+Repository: initial solution skeleton present
 ```
 
 Recommended target framework for the first bootstrap:
@@ -90,6 +90,8 @@ dotnet add tests/LensTracker.Tests/LensTracker.Tests.csproj package FluentAssert
 dotnet build
 dotnet test
 ```
+
+With the selected .NET 10 SDK, the solution file is `LensBuildTracker.slnx`.
 
 ## Suggested Shared Build Settings
 

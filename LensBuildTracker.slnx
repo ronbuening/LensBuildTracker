@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LensTracker.App/LensTracker.App.csproj" />
+    <Project Path="src/LensTracker.Cli/LensTracker.Cli.csproj" />
+    <Project Path="src/LensTracker.Core/LensTracker.Core.csproj" />
+    <Project Path="src/LensTracker.LensVisualizer/LensTracker.LensVisualizer.csproj" />
+    <Project Path="src/LensTracker.Store/LensTracker.Store.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LensTracker.Tests/LensTracker.Tests.csproj" />
+  </Folder>
+</Solution>

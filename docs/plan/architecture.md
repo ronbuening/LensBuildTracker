@@ -5,7 +5,7 @@ LensBuildTracker should be a local desktop app with domain logic separated from 
 ## Solution Layout
 
 ```text
-LensBuildTracker.sln
+LensBuildTracker.slnx
 Directory.Build.props
 .editorconfig
 src/
