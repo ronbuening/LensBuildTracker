@@ -2,6 +2,16 @@
 
 Use [Setup And Bootstrap](../setup.md) for exact commands.
 
+Current completed baseline:
+
+- Phase 0 complete.
+- Phase 1 complete.
+- Phase 2 complete for the first Core-only scanner/lifecycle slice.
+
+Next planned phase:
+
+- Phase 3: SQLite Persistence.
+
 ## Phase 0: Confirm Assumptions
 
 Goal:
@@ -40,6 +50,13 @@ Goal:
 Acceptance:
 
 - Fixture folders produce deterministic records and lifecycle statuses.
+
+Implemented scope:
+
+- Recursive read-only staging folder scan.
+- File classification for PDFs, `.analysis.md`, `.data.ts`, and unknown files.
+- Lens key normalization, patent reference extraction, grouping, PDF linking by patent reference, unassigned PDF reporting, and lifecycle inference through `TypeScriptDataPresent`.
+- Warnings for missing linked PDF, missing analysis patent reference, mismatched references, ambiguous PDF matches, duplicate candidates, case collisions, and data older than analysis.
 
 ## Phase 3: SQLite Persistence
 

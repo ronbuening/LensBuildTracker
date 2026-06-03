@@ -19,6 +19,14 @@ other         -> ignored or unknown
 4. High-confidence filename similarity.
 5. Low-confidence candidates marked for review.
 
+Current Phase 2 implementation covers:
+
+- Exact normalized lens key grouping between `.analysis.md` and `.data.ts`.
+- Patent references from Markdown/TypeScript text linked to PDF filenames.
+- Unassigned patent PDF reporting when no analysis/data file references the PDF.
+
+Persisted user assignments, PDF metadata parsing, filename similarity matching, and low-confidence candidate ranking remain later work.
+
 ## Lens Key Normalization
 
 These names should group together:
@@ -61,7 +69,7 @@ Extraction sources for the first implementation:
 
 - PDF filenames.
 - Markdown contents.
-- TypeScript comments and string literals using conservative text scanning.
+- TypeScript text using conservative scanning.
 
 Patent references should be normalized to uppercase and stripped of separators where appropriate.
 

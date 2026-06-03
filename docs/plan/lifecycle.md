@@ -25,6 +25,8 @@ Lifecycle stage and warnings/errors are separate concepts. A lens can be at a la
 
 ## Stage Inference
 
+Current Phase 2 implementation infers stages through `TypeScriptDataPresent`. Later stages require structural TypeScript validation, LensVisualizer integration, validation runs, deployment mapping, and deployed-file comparison.
+
 `Uninitialized`
 
 - No linked PDF, analysis Markdown, or TypeScript data file exists.
@@ -65,8 +67,11 @@ Lifecycle stage and warnings/errors are separate concepts. A lens can be at a la
 
 - Mismatched patent number.
 - Missing analysis patent reference.
+- Missing linked patent PDF.
 - Invalid filename.
 - Ambiguous PDF match.
+- Duplicate normalized candidate.
+- Case collision.
 - TypeScript validation failure.
 - Data file older than analysis file.
 

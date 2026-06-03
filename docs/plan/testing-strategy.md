@@ -4,16 +4,24 @@ Tests should be written before or alongside implementation. Prefer deterministic
 
 ## Core Tests
 
+Implemented Phase 2 coverage:
+
 - Lens identifier normalization.
 - Patent number extraction from filenames.
 - Patent number extraction from Markdown contents.
 - Analysis and TypeScript grouping by normalized key.
 - PDF linking through patent references.
-- Missing file detection.
-- Stale analysis/data detection by modified time and hash.
+- Missing linked PDF warning.
+- Stale analysis/data detection by modified time.
 - Mismatched patent reference detection.
 - Duplicate candidate detection.
 - Case collision detection.
+
+Future Core coverage:
+
+- Missing tracked file detection after persistence exists.
+- Fingerprint-based stale/renamed file continuity after persistence exists.
+- Structural TypeScript data validation.
 
 ## Store Tests
 

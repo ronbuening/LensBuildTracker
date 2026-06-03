@@ -4,8 +4,8 @@
 | --- | --- |
 | Two lenses have similar names | Use normalized keys plus confidence scores. Mark duplicates and near matches as warnings. |
 | One patent contains several embodiments/examples | Store an example label. Require explicit example mapping when ambiguous. |
-| Analysis references the wrong patent | Block the verified-analysis stage and report a patent mismatch error. |
-| Data file generated from stale analysis | Compare data and analysis fingerprints and modified times. Warn or block depending on policy. |
+| Analysis references the wrong patent | Block the verified-analysis stage and report a patent mismatch warning. |
+| Data file generated from stale analysis | Compare data and analysis modified times in the Core scanner; use fingerprints when persistence is added. Warn or block depending on policy. |
 | PDF filename is not a patent number | Keep it as an unassigned PDF. Allow later content match or manual assignment. |
 | Multiple patents describe the same commercial lens | Allow multiple patent references per lens and mark one primary reference when known. |
 | LensVisualizer changes file conventions | Inspect repo structure and package scripts every time. Avoid fixed paths. |

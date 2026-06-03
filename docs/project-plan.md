@@ -10,17 +10,19 @@ Use this file as an index. For implementation work, read only the topic docs rel
 
 ## Current Status
 
-The repository has the initial solution skeleton:
+The repository has the solution skeleton plus the first Core behavior:
 
 - `LensBuildTracker.slnx`
 - Shared build and editor settings
 - Project folders under `src/`
-- Test project under `tests/`
+- Test project and deterministic scanner fixtures under `tests/`
 - Planning docs under `docs/`
 
-The approved direction is C#, Avalonia, SQLite, and a clean separation between scanning/domain logic, persistence, LensVisualizer integration, and UI.
+`LensTracker.Core` now contains domain records/enums, file classification, lens key normalization, conservative patent reference extraction, recursive staging folder scanning, and lifecycle inference through `TypeScriptDataPresent`.
 
-The solution uses the installed `.NET 10.0.300` SDK and `net10.0` target framework. Domain models and application behavior are not implemented yet.
+The approved direction remains C#, Avalonia, SQLite, and a clean separation between scanning/domain logic, persistence, LensVisualizer integration, and UI. `LensTracker.Store`, `LensTracker.LensVisualizer`, `LensTracker.Cli`, and `LensTracker.App` are still scaffold-level beyond project references/templates.
+
+The solution uses the installed `.NET 10.0.300` SDK and `net10.0` target framework. Current verification is `dotnet build` and `dotnet test`.
 
 ## Topic Docs
 
@@ -52,7 +54,7 @@ Prefer progressive disclosure:
 
 ## Open Questions
 
-No question blocks Phase 1.
+No question blocks Phase 3.
 
 Before LensVisualizer integration work:
 
