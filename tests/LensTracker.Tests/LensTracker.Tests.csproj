@@ -21,6 +21,7 @@
     <ProjectReference Include="..\..\src\LensTracker.Core\LensTracker.Core.csproj" />
     <ProjectReference Include="..\..\src\LensTracker.Store\LensTracker.Store.csproj" />
     <ProjectReference Include="..\..\src\LensTracker.LensVisualizer\LensTracker.LensVisualizer.csproj" />
+    <ProjectReference Include="..\..\src\LensTracker.Cli\LensTracker.Cli.csproj" />
   </ItemGroup>
 
 </Project>
