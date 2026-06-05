@@ -1,0 +1,5 @@
+<Project>
+  <!-- Avalonia's build telemetry writes to user application data paths that are not
+       available in the Codex sandbox. Disable it for deterministic local builds. -->
+  <Target Name="AvaloniaStats" />
+</Project>

@@ -115,7 +115,7 @@ Create `Directory.Build.props` after project creation:
 After bootstrapping:
 
 ```bash
-dotnet build
+dotnet build -m:1
 dotnet test
 ```
 
@@ -124,6 +124,10 @@ Expected result:
 - All projects restore successfully.
 - The solution builds.
 - The initial test project passes.
+
+Use `-m:1` for solution builds in sandboxed agent environments. The Avalonia app
+project can hit MSBuild node scheduling issues when the solution is built with
+the .NET CLI's default parallel project build behavior.
 
 ## CLI Diagnostic Runner
 
